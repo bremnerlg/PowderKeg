@@ -1,0 +1,6 @@
+[submodule "examples/DOOM"]
+	path = examples/DOOM
+	url = https://github.com/id-software/doom
+[submodule "examples/wolf3d"]
+	path = examples/wolf3d
+	url = git@github.com:id-Software/wolf3d.git
